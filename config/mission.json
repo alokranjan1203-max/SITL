@@ -1,0 +1,14 @@
+{
+  "home": {
+    "lat": 40.072842,
+    "lon": -105.230575
+  },
+  "takeoff_altitude_m": 10,
+  "waypoints": [
+    {"name": "WP1", "lat": 40.072900, "lon": -105.230450, "altitude_m": 10},
+    {"name": "WP2", "lat": 40.072980, "lon": -105.230575, "altitude_m": 12},
+    {"name": "WP3", "lat": 40.072900, "lon": -105.230700, "altitude_m": 10}
+  ],
+  "acceptance_radius_m": 3,
+  "rtl_after_mission": true
+}
