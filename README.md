@@ -83,11 +83,3 @@ Metrics are printed as JSON and saved beside the CSV. `cross_track_error_m` is c
 - GPS-position telemetry is sampled at 2 Hz. Brief excursions between samples can be missed.
 - RTL is the final action; verify your SITL home position and parameters before starting.
 
-## Viva details to fill in
-
-- Name: ____________________
-- Roll No.: ____________________
-- Department: Information Technology
-- Semester: 7th
-- Project Guide: ____________________
-- Project Progress Viva: 06.10.2026
